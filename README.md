@@ -1,5 +1,7 @@
 # Astro Supabase Starter
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json&style=flat-square&label=CodSpeed)](https://codspeed.io/Ashishsonavane/astro-supabase-starter?utm_source=badge)
+
 ![Astro Supabase Starter Preview](astro-supabase-starter-preview.png)
 
 **View demo:** [https://astro-supabase-starter.netlify.app/](https://astro-supabase-starter.netlify.app/)
@@ -37,13 +39,13 @@ All commands are run from the root of the project, from a terminal:
 
 ### Set up the database
 
-To use this template, you’ll need to set up and seed a new Supabase database.
+To use this template, you'll need to set up and seed a new Supabase database.
 
 1. Create a new Supabase project.
 2. Run the SQL commands found in the `supabase/migrations` directory in the Supabase UI.
 3. To seed the database with data, you can import the contents of the `supabase/seed.csv` file in the Supabase UI.
 
-ℹ️ _Note: This template was created to be used with the Supabase extension for Netlify. If you don’t wish to use the Netlify Supabase extension, you will need to set the `SUPABASE_DATABASE_URL` and `SUPABASE_ANON_KEY` environment variables in the `.env` file._
+ℹ️ _Note: This template was created to be used with the Supabase extension for Netlify. If you don't wish to use the Netlify Supabase extension, you will need to set the `SUPABASE_DATABASE_URL` and `SUPABASE_ANON_KEY` environment variables in the `.env` file._
 
 ### Install and run locally
 
